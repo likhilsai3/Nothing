@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweets - Our Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Our Shop</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="hots.html" class="nav-link">Hots</a>
+                </li>
+                <li class="nav-item">
+                    <a href="sweets.html" class="nav-link active">Sweets</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Sweet Products</h1>
+                <p>Indulge in our delicious sweet treats</p>
+            </div>
+        </section>
+
+        <section class="products">
+            <div class="container">
+                <div class="product-controls">
+                    <div class="search-bar">
+                        <input type="text" id="searchInput" placeholder="Search sweet products...">
+                        <button type="button"><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="sort-options">
+                        <select id="sortSelect">
+                            <option value="default">Sort by</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="name">Name: A to Z</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="sweetProductsGrid">
+                    <!-- Products will be dynamically loaded here -->
+                </div>
+
+                <div class="no-products" id="noSweetProducts" style="display: none;">
+                    <i class="fas fa-box-open"></i>
+                    <h3>No sweet products available</h3>
+                    <p>Check back later for new arrivals!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Our Shop</h3>
+                    <p>Your trusted partner for quality products</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="hots.html">Hots</a></li>
+                        <li><a href="sweets.html">Sweets</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>123 Main Street, City, State 12345</p>
+                    <p>+1 (555) 123-4567</p>
+                    <p>info@ourshop.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Our Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
